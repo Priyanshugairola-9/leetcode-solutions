@@ -1,7 +1,7 @@
 <!-- LOCALLEET:START (written by LocalLeet; edit outside these lines) -->
 ## LeetCode solutions
 
-9 problems.
+10 problems.
 
 | # | Problem | Solutions |
 |---|---|---|
@@ -13,5 +13,6 @@
 | 1961 | [check-if-string-is-a-prefix-of-array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Python3](problems/1961-check-if-string-is-a-prefix-of-array/solution.py) |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [Python3](problems/3842-toggle-light-bulbs/solution.py) |
 | 3856 | [trim-trailing-vowels](https://leetcode.com/problems/trim-trailing-vowels/) | [Python3](problems/3856-trim-trailing-vowels/solution.py) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | [Python3](problems/3894-traffic-signal-color/solution.py) |
 | 3959 | [check-good-integer](https://leetcode.com/problems/check-good-integer/) | [Python3](problems/3959-check-good-integer/solution.py) |
 <!-- LOCALLEET:END -->
