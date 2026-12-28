@@ -1,7 +1,7 @@
 <!-- LOCALLEET:START (written by LocalLeet; edit outside these lines) -->
 ## LeetCode solutions
 
-10 problems.
+11 problems.
 
 | # | Problem | Solutions |
 |---|---|---|
@@ -11,6 +11,7 @@
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [Python3](problems/0319-bulb-switcher/solution.py) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [Python3](problems/0672-bulb-switcher-ii/solution.py) |
 | 1961 | [check-if-string-is-a-prefix-of-array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Python3](problems/1961-check-if-string-is-a-prefix-of-array/solution.py) |
+| 2595 | [Number of Even and Odd Bits](https://leetcode.com/problems/number-of-even-and-odd-bits/) | [Python3](problems/2595-number-of-even-and-odd-bits/solution.py) |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [Python3](problems/3842-toggle-light-bulbs/solution.py) |
 | 3856 | [trim-trailing-vowels](https://leetcode.com/problems/trim-trailing-vowels/) | [Python3](problems/3856-trim-trailing-vowels/solution.py) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | [Python3](problems/3894-traffic-signal-color/solution.py) |
