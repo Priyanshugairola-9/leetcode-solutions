@@ -1,7 +1,7 @@
 <!-- LOCALLEET:START (written by LocalLeet; edit outside these lines) -->
 ## LeetCode solutions
 
-11 problems.
+12 problems.
 
 | # | Problem | Solutions |
 |---|---|---|
@@ -9,6 +9,7 @@
 | 111 | [minimum-depth-of-binary-tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | [C++](problems/0111-minimum-depth-of-binary-tree/solution.cpp) |
 | 231 | [power-of-two](https://leetcode.com/problems/power-of-two/) | [Python3](problems/0231-power-of-two/solution.py) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [Python3](problems/0319-bulb-switcher/solution.py) |
+| 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | [C++](problems/0371-sum-of-two-integers/solution.cpp) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [Python3](problems/0672-bulb-switcher-ii/solution.py) |
 | 1961 | [check-if-string-is-a-prefix-of-array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Python3](problems/1961-check-if-string-is-a-prefix-of-array/solution.py) |
 | 2595 | [Number of Even and Odd Bits](https://leetcode.com/problems/number-of-even-and-odd-bits/) | [Python3](problems/2595-number-of-even-and-odd-bits/solution.py) |
