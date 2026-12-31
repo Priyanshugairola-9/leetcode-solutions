@@ -1,7 +1,7 @@
 <!-- LOCALLEET:START (written by LocalLeet; edit outside these lines) -->
 ## LeetCode solutions
 
-13 problems.
+14 problems.
 
 | # | Problem | Solutions |
 |---|---|---|
@@ -11,6 +11,7 @@
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [Python3](problems/0319-bulb-switcher/solution.py) |
 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | [C++](problems/0371-sum-of-two-integers/solution.cpp) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [Python3](problems/0672-bulb-switcher-ii/solution.py) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | [Python3](problems/1791-find-center-of-star-graph/solution.py) |
 | 1961 | [check-if-string-is-a-prefix-of-array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Python3](problems/1961-check-if-string-is-a-prefix-of-array/solution.py) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [Python3](problems/2053-kth-distinct-string-in-an-array/solution.py) |
 | 2595 | [Number of Even and Odd Bits](https://leetcode.com/problems/number-of-even-and-odd-bits/) | [Python3](problems/2595-number-of-even-and-odd-bits/solution.py) |
