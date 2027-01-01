@@ -1,10 +1,11 @@
 <!-- LOCALLEET:START (written by LocalLeet; edit outside these lines) -->
 ## LeetCode solutions
 
-15 problems.
+16 problems.
 
 | # | Problem | Solutions |
 |---|---|---|
+| 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | [C++](problems/0061-rotate-list/solution.cpp) |
 | 70 | [climbing-stairs](https://leetcode.com/problems/climbing-stairs/) | [C++](problems/0070-climbing-stairs/solution.cpp) |
 | 111 | [minimum-depth-of-binary-tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | [C++](problems/0111-minimum-depth-of-binary-tree/solution.cpp) |
 | 231 | [power-of-two](https://leetcode.com/problems/power-of-two/) | [Python3](problems/0231-power-of-two/solution.py) |
