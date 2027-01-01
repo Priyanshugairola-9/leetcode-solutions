@@ -1,13 +1,14 @@
 <!-- LOCALLEET:START (written by LocalLeet; edit outside these lines) -->
 ## LeetCode solutions
 
-14 problems.
+15 problems.
 
 | # | Problem | Solutions |
 |---|---|---|
 | 70 | [climbing-stairs](https://leetcode.com/problems/climbing-stairs/) | [C++](problems/0070-climbing-stairs/solution.cpp) |
 | 111 | [minimum-depth-of-binary-tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | [C++](problems/0111-minimum-depth-of-binary-tree/solution.cpp) |
 | 231 | [power-of-two](https://leetcode.com/problems/power-of-two/) | [Python3](problems/0231-power-of-two/solution.py) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [Python3](problems/0278-first-bad-version/solution.py) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [Python3](problems/0319-bulb-switcher/solution.py) |
 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | [C++](problems/0371-sum-of-two-integers/solution.cpp) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [Python3](problems/0672-bulb-switcher-ii/solution.py) |
